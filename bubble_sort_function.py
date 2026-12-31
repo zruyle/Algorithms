@@ -6,7 +6,7 @@ def bubble_sort(list):
                 list[idx],list[idx+1] = list[idx+1],list[idx]
     return list
 
-    list = [25,21,22,24,23,27,26]
-    print(f"LIST: {list}")
-    sorted = bubble_sort(list)
-    print(f"SORTED: {sorted}")  
+list = [25,21,22,24,23,27,26]
+print(f"LIST: {list}")
+sorted = bubble_sort(list)
+print(f"SORTED: {sorted}")  
